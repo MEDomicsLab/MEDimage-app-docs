@@ -1,8 +1,10 @@
 ---
+description: >-
+  This page lists the current limitations of MEDiml and our vision for future
+  releases.
 icon: chart-gantt
-cover: >-
-  https://images.unsplash.com/photo-1695939916110-3e8f44ee3441?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxOTcwMjR8MHwxfHNlYXJjaHwyfHxsaW1pdHN8ZW58MHx8fHwxNzkzNDkzMjg3fDA&ixlib=rb-4.1.0&q=85
-coverY: 162.06
+cover: .gitbook/assets/Limitations.png
+coverY: 0
 layout:
   width: default
   cover:
@@ -31,10 +33,6 @@ layout:
 
 # Limitations and Future Work
 
-## Limitations and future work
-
-This page lists the current limitations of MEDiml and the features planned for future releases.
-
 ### Data formats
 
 * **Supported formats:** only the DICOM and NIfTI formats are currently supported. Support for the NRRD format will be added in future releases.
@@ -57,5 +55,5 @@ Until mixed formats are supported, convert your images and masks to the same for
 | Data splitting | Random subsampling, cross-validation, by institution | Bootstrapping, LOOCV |
 
 {% hint style="info" %}
-If you need one of these features or encounter another limitation, feel free to open an issue on [GitHub](https://github.com/MEDomicsLab/MEDiml-pkg/issues).
+If you need one of these features or encounter another limitation, feel free to open an issue on [GitHub](https://github.com/MEDomicsLab/MEDiml-app/issues/new/choose).
 {% endhint %}

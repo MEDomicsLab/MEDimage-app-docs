@@ -1,9 +1,35 @@
 ---
 description: >-
   Our software provides tools for model training using extracted features and
-  facilitates the analysis of machine learning results, with a focus on
-  identifying the optimal feature types.
+  facilitates the analysis of machine learning results, with a focus on the
+  simplest models possible.
 icon: microchip-ai
+cover: .gitbook/assets/Learning.png
+coverY: 0
+layout:
+  width: default
+  cover:
+    visible: true
+    size: hero
+    mask: none
+  title:
+    visible: true
+  description:
+    visible: true
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: true
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
+  anchors:
+    visible: true
 ---
 
 # Learning

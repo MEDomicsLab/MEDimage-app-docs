@@ -1,6 +1,31 @@
 ---
-description: Instruction on how to use the code generation feature.
 icon: recycle
+cover: .gitbook/assets/CodeGeneration.png
+coverY: 0
+layout:
+  width: default
+  cover:
+    visible: true
+    size: hero
+    mask: none
+  title:
+    visible: true
+  description:
+    visible: true
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: true
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
+  anchors:
+    visible: true
 ---
 
 # Code generation
@@ -45,7 +70,7 @@ In most cases, you need to select the appropriate kernel before running the Jupy
 <figure><img src=".gitbook/assets/JupyterNotebookKernel.png" alt=""><figcaption></figcaption></figure>
 
 {% hint style="warning" %}
-If _med\_conda\_env_ kernel is missing from your kernel's list.  Follow the instructions below to add it.
+If the _med\_conda\_env_ kernel is missing from your kernel list.  Follow the instructions below to add it.
 {% endhint %}
 
 Add your _med\_conda\_env_ to your kernel's list by running the following two commands:
@@ -55,4 +80,4 @@ conda activate med_conda_env
 python -m ipykernel install --user --name=med_conda_env
 ```
 
-Please feel free to [contact us](/broken/pages/dkwlHK5JQCSSkD9Bsf5L) if you need any further assistance :innocent:.
+You should now be able to generate and interact with notebooks for any machine learning experiment of your choice.

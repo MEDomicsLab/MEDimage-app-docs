@@ -1,14 +1,13 @@
 ---
 icon: wrench
-cover: >-
-  https://img.magnific.com/free-vector/business-man-depressed-stressed-watching-decrease-graph-stock-financial-trade-market-diagram_1150-39760.jpg?semt=ais_hybrid&w=740&q=80
-coverY: -65.38152610441767
+cover: .gitbook/assets/Troubleshooting.png
+coverY: 0
 layout:
   width: default
   cover:
     visible: true
     size: hero
-    mask: radial
+    mask: none
   title:
     visible: true
   description:
@@ -31,17 +30,25 @@ layout:
 
 # Troubleshooting
 
-## Common Errors and Troubleshooting
+{% hint style="info" %}
+Can't find your issue here? Please open a new issue on [GitHub](https://github.com/MEDomicsLab/MEDiml-app/issues).
+{% endhint %}
 
-This page documents the most common issues encountered when using MEDiml and the recommended steps to resolve them.
+<details>
 
-#### The Settings Page: Your First Diagnostic Tool
+<summary>How to read the settings page</summary>
 
 The **Settings** page is the central diagnostic page of the application. Whenever MEDiml is not behaving as expected, this should be the first place you visit.
 
 <figure><img src=".gitbook/assets/SettingsPage.png" alt=""><figcaption><p>MEDiml's settings page</p></figcaption></figure>
 
-#### Red Dot on the Settings Icon
+</details>
+
+<details>
+
+<summary>Red Dot on the Settings Icon</summary>
+
+
 
 A **red dot** displayed on the Settings icon indicates that one or more critical services or requirements are not configured correctly.
 
@@ -53,7 +60,11 @@ When this occurs:
 2. Review all status indicators.
 3. Resolve any warnings or errors before continuing.
 
-#### Go Server Status
+</details>
+
+<details>
+
+<summary>Go Server</summary>
 
 {% hint style="info" %}
 **Expected Status:** ✅ **Running**
@@ -75,11 +86,11 @@ If the server does not start:
 * Click **Start Server** again.
 * Repeat the process a few times if necessary.
 
-#### Still Not Working?
+</details>
 
-If the status never changes to **Running**, please [contact the MEDiml team](/broken/pages/dkwlHK5JQCSSkD9Bsf5L) and provide any error messages available in the developer console.
+<details>
 
-#### Python Environment Path
+<summary>Python Environment Path</summary>
 
 The **Python Environment Path** setting must never be empty.
 
@@ -101,7 +112,11 @@ If the path is empty or invalid:
 2. Launch the **First Setup** wizard (see below).
 3. Reinstall or reconfigure the bundled environment.
 
-#### MongoDB Server
+</details>
+
+<details>
+
+<summary>MongoDB Server</summary>
 
 MEDiml uses MongoDB for internal data management.
 
@@ -120,9 +135,11 @@ If needed:
 * Wait at least **60 seconds** between attempts.
 * Retry several times.
 
-If the problem persists, [contact](/broken/pages/dkwlHK5JQCSSkD9Bsf5L) the MEDiml team.
+</details>
 
-### First Setup Modal
+<details>
+
+<summary>First Setup Modal</summary>
 
 The **Show First Setup Modal** option can be used at any time to rerun the initial installation procedure.
 
@@ -139,7 +156,11 @@ The **Show First Setup Modal** option can be used at any time to rerun the initi
 
 Running the wizard will reinstall and reconfigure the required components.
 
-#### Python Bundled Status
+</details>
+
+<details>
+
+<summary>Python Bundled Status</summary>
 
 {% hint style="info" %}
 Expected Status: ✅ Yes
@@ -153,9 +174,11 @@ The bundled Python installation is missing or could not be detected.
 
 Launch the **First Setup Wizard** and reinstall the bundled environment.
 
-***
+</details>
 
-### Required Packages
+<details>
+
+<summary>Required Packages</summary>
 
 MEDiml depends on several Python packages to perform feature extraction, machine learning, and data processing.
 
@@ -174,9 +197,11 @@ Expected Status: ✅ All requirements are met
 
 The status should return to: **All requirements are met** before running any workflows.
 
-***
+</details>
 
-### Viewing Developer Logs
+<details>
+
+<summary>Viewing Developer Logs</summary>
 
 When troubleshooting a problem, additional information can be obtained through the developer tools.
 
@@ -200,9 +225,11 @@ The console displays:
 
 Sharing these messages with the MEDiml team can significantly speed up issue diagnosis and resolution.
 
-***
+</details>
 
-### If the Application Freezes
+<details>
+
+<summary>The application froze</summary>
 
 Occasionally, the graphical interface may stop responding.
 
@@ -215,15 +242,10 @@ Occasionally, the graphical interface may stop responding.
 
 This reloads the interface without requiring a full application restart and often resolves temporary UI issues.
 
+</details>
+
 ***
 
 ### Still Experiencing Issues?
 
-If none of the above solutions resolve the problem:
-
-1. Verify all statuses in the **Settings** page.
-2. Open the **Developer Tools Console** and collect any error messages.
-3. Take screenshots when possible.
-4. [Contact the MEDiml team](/broken/pages/dkwlHK5JQCSSkD9Bsf5L) with the collected information.
-
-The more details you provide, the faster the issue can be diagnosed and resolved.
+If you are still facing problems, please check the [issue tracker](https://github.com/MEDomicsLab/MEDiml-app/issues) for similar bugs; if none are found, [open a new issue](https://github.com/MEDomicsLab/MEDiml-app/issues/new/choose) and provide any logs available in the developer console. The more details you provide, the faster the issue can be diagnosed and resolved.

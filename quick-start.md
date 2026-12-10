@@ -1,9 +1,44 @@
 ---
 description: Installation of the app
 icon: play
+cover: .gitbook/assets/QuickStart.png
+coverY: 0
+layout:
+  width: default
+  cover:
+    visible: true
+    size: hero
+    mask: none
+  title:
+    visible: true
+  description:
+    visible: true
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: true
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
+  anchors:
+    visible: true
 ---
 
 # Quick start
+
+### Quick documentation guide
+
+* This page provides a general introduction to the MEDiml application and the people behind it.
+* To download and install the application, go to the [next page](quick-start.md).
+* For tutorials, refer to the [radiomics page](radiomics/).
+* Use the [_Forms_ ](https://app.gitbook.com/s/WC0t7nEhhoOT73GRY714/forms)section to contact us or to report an issue.
+* The [_Media_ ](https://app.gitbook.com/s/WC0t7nEhhoOT73GRY714/media)section contains all our communication and interaction websites.
+* If you are ready to add your touch to our application, refer to the [contribution page](contributing.md).
 
 ## How to Download and Install the MEDiml Application
 

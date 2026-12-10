@@ -1,31 +1,58 @@
 ---
-description: Brief introduction to Radiomics
 icon: brain
-cover: ../.gitbook/assets/1_G8AQ-37RCqf2rN6RbJvZ1A.webp
-coverY: 148.34772896500374
+cover: ../.gitbook/assets/Radiomics.png
+coverY: 0
+layout:
+  width: default
+  cover:
+    visible: true
+    size: hero
+    mask: none
+  title:
+    visible: true
+  description:
+    visible: true
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: true
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
+  anchors:
+    visible: true
 ---
 
 # Radiomics
 
-### What is radiomics?
+{% columns %}
+{% column %}
+**Radiomics refers to** the high-throughput quantitative image analysis that aims to extract a large number of features characterizing a region of interest in the medical image. Radiomics analysis can be performed on medical images from different modalities, e.g., magnetic resonance imaging (MRI), computed tomography (CT), and positron emission tomography (PET). This approach enhances the existing data available to clinicians by quantifying the spatial distribution of signal intensities, voxel interrelationships, and textural information.
+{% endcolumn %}
 
-Radiomics refers to the high-throughput quantitative image analysis that aims to extract a large number of features characterizing a region of interest in the medical image. Radiomics analysis can be performed on medical images from different modalities, e.g., magnetic resonance imaging (MRI), computed tomography (CT), and positron-emission tomography (PET). This approach enhances the existing data available to clinicians by quantifying the spatial distribution of signal intensities, voxel interrelationships, and textural information.
-
+{% column %}
 <figure><img src="../.gitbook/assets/1_xyKWod1e-L2WJp4asly68w.webp" alt="" width="360"><figcaption><p>Image credit: <a href="https://med.stanford.edu/gevaertlab/ReviewRadiomicsBrain.html">Review on Radiomics for Brain Tumors</a>.</p></figcaption></figure>
+{% endcolumn %}
+{% endcolumns %}
 
 ### Radiomics typical workflow
 
 The figure below demonstrates the necessary stages in a typical radiomics pipeline, emphasizing the crucial aspects of the radiomics analysis procedure.
 
-<figure><img src="../.gitbook/assets/1_HAKPcI7WxSPdfKOO-wqMDw.webp" alt=""><figcaption><p>Radiomics analysis typical workflow</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/Radiomics  Workflow Modern.png" alt=""><figcaption><p>Radiomics analysis typical workflow</p></figcaption></figure>
 
 ### Radiomics features
 
 Feature extraction is the final processing step where feature descriptors are utilized to quantify characteristics of the grey levels within the ROI. The set of features can be classified into various families, including intensity-based statistical features, intensity histogram-based features, intensity-volume histogram-based features, morphological features, local intensity features, and texture matrix-based features. Each family has the potential to reveal tumoral patterns, size, shape, and textural characteristics that may not be discernible to the naked eye. Additionally, features can be computed on the base image, as well as from filtered images.
 
-<figure><img src="../.gitbook/assets/1_pDFLhzKeH-vEjHaXFKztaQ.webp" alt=""><figcaption><p>Feature categories</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/Radiomics Feature levels Modern.png" alt=""><figcaption><p>Feature families</p></figcaption></figure>
 
-Many different ways and formulas exist to calculate these features, therefore, adherence to the [Image Biomarker Standardization Initiative (IBSI)](https://theibsi.github.io/) guidelines is recommended. These guidelines offer a consensus for standardized feature calculations for all radiomic features.
+Many different ways and formulas exist to calculate these features; therefore, adherence to the [Image Biomarker Standardization Initiative (IBSI)](https://theibsi.github.io/) guidelines is recommended. These guidelines offer a consensus for standardized feature calculations for all radiomic features.
 
 **Craving more details? Keep reading** [**here**](https://medium.com/@mahdiall99/radiomics-in-medical-imaging-a-brief-introduction-3208863aae87)**.**
 
@@ -43,14 +70,14 @@ Before radiotherapy, the treatment planning system calculates how much radiation
 
 #### Dosiomics
 
-Dosiomics applies the radiomics idea to dose maps. Radiomics describes what the tissue looks like. Dosiomics describes how the radiation was delivered to an ROI: how much dose, how evenly it was spread, and how closely it was shaped around the target. These features are typically used, often alongside radiomics, to model treatment outcome and side effects.
+Dosiomics applies the radiomics idea to dose maps. Radiomics describes what the tissue looks like. Dosiomics describes how the radiation was delivered to an ROI: how much dose, how evenly it was spread, and how closely it was shaped around the target. These features are typically used, often alongside radiomics, to model treatment outcomes and side effects.
 
 #### When to use it
 
-Only when the scans you extract from are dose maps and you want dose features in your results. In the **Batch Extractor**, turn on **Advanced → Analyze dose maps**. You also need:
+Only when the scans you extract from are dose maps, and you want dose features in your results. In the **Batch Extractor**, turn on **Advanced → Analyze dose maps**. You also need:
 
 1. **Dose features** turned on in the extraction settings (**Extraction settings → Edit → Feature families → Dose**). The **Vx thresholds** and **Dose mask extension** are set there as well.
-2. A **prescribed doses CSV** with a `PatientID` column matching your scans, and a column giving each patient's prescription dose in Gy (the dose the physician intended the target to receive).
+2. A **prescribed doses CSV** with a `PatientID` column matching your scans, and a column giving each patient's prescribed dose in Gy (the dose the physician intended the target to receive).
 
 {% hint style="warning" %}
 Without a prescription dose, only **D2**, **D98**, **D95** and the **ICRU-83 heterogeneity index** can be computed. The other features are left empty.
@@ -79,3 +106,5 @@ Without a prescription dose, only **D2**, **D98**, **D95** and the **ICRU-83 het
 | `Fdos_HI_method_ICRU-83`  | ratio | Heterogeneity index (D2 − D98) / D50: how uneven the dose is within the ROI. 0 means perfectly uniform.                                             |
 | `Fdos_HI_method_RTOG`     | ratio | Maximum dose in the ROI divided by the prescription dose. Values above 1 indicate hot spots.                                                        |
 | `Fdos_Vx_cc`, `Fdos_Vx_p` | cc, % | Volume of the ROI receiving at least x Gy, in cc and as a percentage. One pair per Vx threshold (2, 4, 8, 10, 12, 15, 20, 25 and 30 Gy by default). |
+
+We hope that by now, you are familiar with radiomics and dosiomics, and ready to dig deeper into how these techniques can help shape clinical decisions.
