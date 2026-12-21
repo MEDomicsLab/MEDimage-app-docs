@@ -157,11 +157,11 @@ The good news is that MEDiml automatically downloads, organizes, and prepares al
 
 * Set up your workspace to get started. _Don't know how? No worries, follow the steps in the figure below:_
 
-<figure><img src="../.gitbook/assets/MEDiml_create_ws.png" alt=""><figcaption><p>How to choose a workspace folde in MEDiml</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/MEDiml_create_ws.webp" alt=""><figcaption><p>How to choose a workspace folde in MEDiml</p></figcaption></figure>
 
 * Select Light or Full POC, click the Download button, and wait for the download to complete (Full POC might take a while). MEDiml will automatically retrieve the data and organize it within:
 
-<figure><img src="../.gitbook/assets/DownloadButtons.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/DownloadButtons.webp" alt=""><figcaption></figcaption></figure>
 
 Once the download is complete, you can proceed to the next section.
 
@@ -171,13 +171,13 @@ Before performing any analysis, it is worth taking a few minutes to explore the 
 
 Within the workspace, the dataset is organized as follows:
 
-<figure><img src="../.gitbook/assets/Workspace4.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/Workspace4.webp" alt=""><figcaption></figcaption></figure>
 
 **Patient Folders**
 
 Each patient folder contains four imaging modalities:
 
-<figure><img src="../.gitbook/assets/image (13).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (13).webp" alt=""><figcaption></figcaption></figure>
 
 Each modality folder contains:
 

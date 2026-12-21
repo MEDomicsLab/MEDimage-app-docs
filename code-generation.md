@@ -36,23 +36,23 @@ After running one or multiple experiment pipelines, follow the instructions belo
 
 * Open the results panel:
 
-<figure><img src=".gitbook/assets/CodeGeneration1.png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/CodeGeneration1.webp" alt=""><figcaption></figcaption></figure>
 
 * Click the _Generate_ button to select your pipelines for code generation:
 
-<figure><img src=".gitbook/assets/CodeGeneration2.png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/CodeGeneration2.webp" alt=""><figcaption></figcaption></figure>
 
 * Select the pipelines
 
-<figure><img src=".gitbook/assets/CodeGeneration3.png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/CodeGeneration3.webp" alt=""><figcaption></figcaption></figure>
 
 * Click generation:
 
-<figure><img src=".gitbook/assets/CodeGeneration4.png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/CodeGeneration4.webp" alt=""><figcaption></figcaption></figure>
 
 Consequently, a[ _juypter notebook_](https://jupyter.org/) will automatically open with the generated code:
 
-<figure><img src=".gitbook/assets/image.png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/image.webp" alt=""><figcaption></figcaption></figure>
 
 
 
@@ -67,7 +67,7 @@ In most cases, you need to select the appropriate kernel before running the Jupy
 * Select: _med\_conda\_env_
 * The selected kernel's name must appear on the top right
 
-<figure><img src=".gitbook/assets/JupyterNotebookKernel.png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/JupyterNotebookKernel.webp" alt=""><figcaption></figcaption></figure>
 
 {% hint style="warning" %}
 If the _med\_conda\_env_ kernel is missing from your kernel list.  Follow the instructions below to add it.
