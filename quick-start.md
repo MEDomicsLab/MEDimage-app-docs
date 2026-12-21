@@ -1,7 +1,7 @@
 ---
 description: Installation of the app
 icon: play
-cover: .gitbook/assets/QuickStart.png
+cover: .gitbook/assets/QuickStart.webp
 coverY: 0
 layout:
   width: default

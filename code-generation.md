@@ -1,6 +1,6 @@
 ---
 icon: recycle
-cover: .gitbook/assets/CodeGeneration.png
+cover: .gitbook/assets/CodeGeneration.webp
 coverY: 0
 layout:
   width: default

@@ -3,7 +3,7 @@ description: >-
   Rundown of the user-interface and its various parts (pages, buttons, etc.) and
   how to navigate it.
 icon: grid-round-4
-cover: .gitbook/assets/InterfaceOverview.png
+cover: .gitbook/assets/InterfaceOverview.webp
 coverY: 0
 layout:
   width: default

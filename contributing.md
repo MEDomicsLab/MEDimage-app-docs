@@ -1,6 +1,6 @@
 ---
 icon: people-carry-box
-cover: .gitbook/assets/Contrib.png
+cover: .gitbook/assets/Contrib.webp
 coverY: 0
 layout:
   width: default

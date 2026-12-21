@@ -1,7 +1,7 @@
 ---
 description: MEDiml, the application
 icon: hand-wave
-cover: .gitbook/assets/Welcome.png
+cover: .gitbook/assets/Welcome.webp
 coverY: 0
 layout:
   width: default

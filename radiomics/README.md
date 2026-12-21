@@ -1,6 +1,6 @@
 ---
 icon: brain
-cover: ../.gitbook/assets/Radiomics.png
+cover: ../.gitbook/assets/Radiomics.webp
 coverY: 0
 layout:
   width: default

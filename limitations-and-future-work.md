@@ -3,7 +3,7 @@ description: >-
   This page lists the current limitations of MEDiml and our vision for future
   releases.
 icon: chart-gantt
-cover: .gitbook/assets/Limitations.png
+cover: .gitbook/assets/Limitations.webp
 coverY: 0
 layout:
   width: default

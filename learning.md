@@ -4,7 +4,7 @@ description: >-
   facilitates the analysis of machine learning results, with a focus on the
   simplest models possible.
 icon: microchip-ai
-cover: .gitbook/assets/Learning.png
+cover: .gitbook/assets/Learning.webp
 coverY: 0
 layout:
   width: default

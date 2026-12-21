@@ -3,7 +3,7 @@ description: >-
   A proof of concept (POC) for the MEDiml application using the publicly
   available Soft Tissue Sarcoma Dataset.
 icon: hospital
-cover: ../.gitbook/assets/PoC.png
+cover: ../.gitbook/assets/PoC.webp
 coverY: 392.0261044176707
 coverHeight: 268
 layout:

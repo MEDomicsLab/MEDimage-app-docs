@@ -1,6 +1,6 @@
 ---
 icon: wrench
-cover: .gitbook/assets/Troubleshooting.png
+cover: .gitbook/assets/Troubleshooting.webp
 coverY: 0
 layout:
   width: default

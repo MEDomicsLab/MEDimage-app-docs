@@ -1,6 +1,6 @@
 ---
 icon: circle-question
-cover: .gitbook/assets/AboutUs.png
+cover: .gitbook/assets/AboutUs.webp
 coverY: 0
 layout:
   width: default
