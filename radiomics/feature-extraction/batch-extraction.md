@@ -68,7 +68,7 @@ Whatever the source:
 
 #### Advanced settings
 
-<figure><img src="../../.gitbook/assets/BatchExtractor_Advanced_Settings.jpg" alt=""><figcaption><p>The BatchExtractor's advanced settings</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/BatchExtractor_Advanced_Settings.webp" alt=""><figcaption><p>The BatchExtractor's advanced settings</p></figcaption></figure>
 
 **On the page**
 

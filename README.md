@@ -1,7 +1,7 @@
 ---
 description: MEDiml, the application
 icon: hand-wave
-cover: .gitbook/assets/Welcome.png
+cover: .gitbook/assets/Welcome.webp
 coverY: 0
 layout:
   width: default
@@ -40,13 +40,13 @@ facilitate collaboration between multidisciplinary teams.
 
 MEDiml provides a complexity-driven workflow that&#x20;compares models built from progressively more complex radiomic feature sets, so that researchers can identify a compact feature set suited to a clinical question.&#x20;_MEDiml-app_ shares the same computational framework as the [_MEDiml-pkg_](https://github.com/MEDomicsLab/MEDiml-pkg/), so that code generation exposes visually configured workflows as Python code that researchers can inspect and extend. The two interfaces therefore allow researchers with&#x20;different programming experience to use the same analysis implementation. The following figure provides a full overview of MEDiml.
 
-<figure><img src=".gitbook/assets/Introductory_Figure_MEDiml.png" alt=""><figcaption><p>Overview of the MEDiml application and Python package.</p></figcaption></figure>
+<figure><img src=".gitbook/assets/Introductory_Figure_MEDiml.webp" alt=""><figcaption><p>Overview of the MEDiml application and Python package.</p></figcaption></figure>
 
 ### Our goal
 
 The goal of the MEDiml app is to facilitate radiomics analyses for researchers from various disciplines and push for greater synergy among multidisciplinary teams. To achieve this, the application allows users to design their own experiments by customizing pipelines and defining specific settings. The back-end code is implemented in a modular way, ensuring easy adaptation and modification to meet diverse research needs. Additionally, users can generate Python code for their designed experiments, enabling reproducibility and further customization. With its intuitive interface and robust capabilities, the MEDiml app is designed to enhance research efficiency and collaboration. The following figure depicts the different parts of the app:
 
-<figure><img src=".gitbook/assets/MEDiml · Overview - Modern.png" alt=""><figcaption><p>MEDiml-app modules overview</p></figcaption></figure>
+<figure><img src=".gitbook/assets/MEDiml · Overview - Modern.webp" alt=""><figcaption><p>MEDiml-app modules overview</p></figcaption></figure>
 
 Before diving in, we recommend familiarizing yourself with the concepts of radiomics. You can read more about radiomics [here](radiomics/).
 
@@ -54,7 +54,7 @@ Before diving in, we recommend familiarizing yourself with the concepts of radio
 
 This application is part of the [MEDomics ](https://medomics-udes.gitbook.io/medomicslab-docs)project. It provides a graphical user interface to interact with the [MEDiml package](https://github.com/MEDomics-UdeS/MEDimage), enabling users to extract radiomics features from medical images and analyze the data using machine learning models.
 
-<figure><img src=".gitbook/assets/MEDomics platform · Principles 1 - Modern.png" alt=""><figcaption><p><em>MEDomics</em> overview</p></figcaption></figure>
+<figure><img src=".gitbook/assets/MEDomics platform · Principles 1 - Modern.webp" alt=""><figcaption><p><em>MEDomics</em> overview</p></figcaption></figure>
 
 ### Citing MEDiml
 

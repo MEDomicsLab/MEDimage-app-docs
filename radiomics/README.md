@@ -1,6 +1,6 @@
 ---
 icon: brain
-cover: ../.gitbook/assets/Radiomics.png
+cover: ../.gitbook/assets/Radiomics.webp
 coverY: 0
 layout:
   width: default
@@ -44,13 +44,13 @@ layout:
 
 The figure below demonstrates the necessary stages in a typical radiomics pipeline, emphasizing the crucial aspects of the radiomics analysis procedure.
 
-<figure><img src="../.gitbook/assets/Radiomics  Workflow Modern.png" alt=""><figcaption><p>Radiomics analysis typical workflow</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/Radiomics  Workflow Modern.webp" alt=""><figcaption><p>Radiomics analysis typical workflow</p></figcaption></figure>
 
 ### Radiomics features
 
 Feature extraction is the final processing step where feature descriptors are utilized to quantify characteristics of the grey levels within the ROI. The set of features can be classified into various families, including intensity-based statistical features, intensity histogram-based features, intensity-volume histogram-based features, morphological features, local intensity features, and texture matrix-based features. Each family has the potential to reveal tumoral patterns, size, shape, and textural characteristics that may not be discernible to the naked eye. Additionally, features can be computed on the base image, as well as from filtered images.
 
-<figure><img src="../.gitbook/assets/Radiomics Feature levels Modern.png" alt=""><figcaption><p>Feature families</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/Radiomics Feature levels Modern.webp" alt=""><figcaption><p>Feature families</p></figcaption></figure>
 
 Many different ways and formulas exist to calculate these features; therefore, adherence to the [Image Biomarker Standardization Initiative (IBSI)](https://theibsi.github.io/) guidelines is recommended. These guidelines offer a consensus for standardized feature calculations for all radiomic features.
 
@@ -66,7 +66,7 @@ This module was developed with the help of Dr. _Élodie Gillard_, and feature va
 
 Before radiotherapy, the treatment planning system calculates how much radiation every point of the patient will absorb. The result is a 3D image, the **dose map** (a DICOM `RTDOSE` file), in which each voxel holds an absorbed dose in gray (Gy) rather than a tissue intensity. Because it is aligned with the planning CT, the same regions of interest, such as the tumour or an organ at risk, can be outlined on it.
 
-<figure><img src="../.gitbook/assets/image (17).png" alt=""><figcaption><p>Exemplary dose distributions of a representative patient. Shown are dose distributions (a) of the original treatment plan, (b) of the last treatment fraction without adaptive radiotherapy (ART), (c) of an isoeffective ART, and (d) of an isotoxic ART treatment plan. Source: <a href="https://doi.org/10.1186/s13014-023-02222-7">https://doi.org/10.1186/s13014-023-02222-7</a></p></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (17).webp" alt=""><figcaption><p>Exemplary dose distributions of a representative patient. Shown are dose distributions (a) of the original treatment plan, (b) of the last treatment fraction without adaptive radiotherapy (ART), (c) of an isoeffective ART, and (d) of an isotoxic ART treatment plan. Source: <a href="https://doi.org/10.1186/s13014-023-02222-7">https://doi.org/10.1186/s13014-023-02222-7</a></p></figcaption></figure>
 
 #### Dosiomics
 

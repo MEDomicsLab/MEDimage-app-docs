@@ -10,7 +10,7 @@ A tutorial video is available at the bottom of the page.
 
 The `DataManager` class plays an important role in `MEDiml`. The class is capable of processing raw [DICOM](https://en.wikipedia.org/wiki/DICOM) and [NIfTI](https://brainder.org/2012/09/23/the-nifti-file-format/) data and converting it into binary objects that will be used by `MEDiml`.
 
-<figure><img src="../../.gitbook/assets/DataManager-Data-Processing.png" alt=""><figcaption><p><em>DataManager</em> Page - Data Processing section</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/DataManager-Data-Processing.webp" alt=""><figcaption><p><em>DataManager</em> Page - Data Processing section</p></figcaption></figure>
 
 ### How to Process Data
 

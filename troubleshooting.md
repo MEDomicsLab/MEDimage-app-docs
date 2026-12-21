@@ -1,6 +1,6 @@
 ---
 icon: wrench
-cover: .gitbook/assets/Troubleshooting.png
+cover: .gitbook/assets/Troubleshooting.webp
 coverY: 0
 layout:
   width: default
@@ -40,7 +40,7 @@ Can't find your issue here? Please open a new issue on [GitHub](https://github.c
 
 The **Settings** page is the central diagnostic page of the application. Whenever MEDiml is not behaving as expected, this should be the first place you visit.
 
-<figure><img src=".gitbook/assets/SettingsPage.png" alt=""><figcaption><p>MEDiml's settings page</p></figcaption></figure>
+<figure><img src=".gitbook/assets/SettingsPage.webp" alt=""><figcaption><p>MEDiml's settings page</p></figcaption></figure>
 
 </details>
 
@@ -78,7 +78,7 @@ The **Go Server** is responsible for communication between the graphical interfa
 2. Click **Start Server**.
 3. Wait until the status changes to **Running**.
 
-<figure><img src=".gitbook/assets/HowToStartGo.png" alt=""><figcaption><p>How to start the Go server</p></figcaption></figure>
+<figure><img src=".gitbook/assets/HowToStartGo.webp" alt=""><figcaption><p>How to start the Go server</p></figcaption></figure>
 
 If the server does not start:
 
@@ -152,7 +152,7 @@ The **Show First Setup Modal** option can be used at any time to rerun the initi
 * The bundled environment is missing.
 * You are unsure whether the installation completed successfully.
 
-<figure><img src=".gitbook/assets/FirstModal.png" alt=""><figcaption><p>MEDiml's first setup wizard</p></figcaption></figure>
+<figure><img src=".gitbook/assets/FirstModal.webp" alt=""><figcaption><p>MEDiml's first setup wizard</p></figcaption></figure>
 
 Running the wizard will reinstall and reconfigure the required components.
 
@@ -193,7 +193,7 @@ Expected Status: ✅ All requirements are met
 3. Click **Install**.
 4. Wait for the installation to complete.
 
-<figure><img src=".gitbook/assets/MissingPackages.png" alt=""><figcaption><p>How to ensure all python packages are installed</p></figcaption></figure>
+<figure><img src=".gitbook/assets/MissingPackages.webp" alt=""><figcaption><p>How to ensure all python packages are installed</p></figcaption></figure>
 
 The status should return to: **All requirements are met** before running any workflows.
 
@@ -211,7 +211,7 @@ When troubleshooting a problem, additional information can be obtained through t
 2. Select **Toggle Developer Tools**.
 3. Open the **Console** tab.
 
-<figure><img src=".gitbook/assets/DeveloperTools.png" alt=""><figcaption><p>How to check the logs' console</p></figcaption></figure>
+<figure><img src=".gitbook/assets/DeveloperTools.webp" alt=""><figcaption><p>How to check the logs' console</p></figcaption></figure>
 
 **Why This Helps**
 
@@ -238,7 +238,7 @@ Occasionally, the graphical interface may stop responding.
 1. Click **Help** in the top menu bar.
 2. Select **Force Reload**.
 
-<figure><img src=".gitbook/assets/FroceReload.png" alt="" width="375"><figcaption><p>How to force reload MEDiml</p></figcaption></figure>
+<figure><img src=".gitbook/assets/FroceReload.webp" alt="" width="375"><figcaption><p>How to force reload MEDiml</p></figcaption></figure>
 
 This reloads the interface without requiring a full application restart and often resolves temporary UI issues.
 
